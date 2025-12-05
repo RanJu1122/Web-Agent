@@ -1,0 +1,30 @@
+The first figure in the PDF, labeled as "Picture 1," is a detailed diagram illustrating the architecture of the Qwen3 LM Dense/MoE Decoder. Here's a breakdown of its components:
+
+1. **Header**: The title "Qwen3 LM Dense/MoE Decoder" is prominently displayed at the top in a light orange rectangular box with a purple border.
+
+2. **Input Representation**:
+   - The input is represented as a sequence of colored blocks, which are categorized into different types:
+     - **Images and videos here**: Represented by various colored blocks (light blue, pink, yellow, orange, teal, etc.), indicating different types of media inputs.
+     - **Text tokens**: Represented by small black squares, indicating textual input.
+     - **Timestamp in text format**: Indicated by a small black square followed by a label "<0.0 seconds>", suggesting the temporal aspect of the input.
+
+3. **Tokenization**:
+   - The input sequence is divided into segments, each representing a specific type of media or text:
+     - **11427 tokens Picture 1**: A large segment of light blue blocks representing an image.
+     - **8 tokens Picture 2**: A smaller segment of yellow blocks representing another image.
+     - **1125 tokens Picture 3**: Another segment of orange blocks representing a third image.
+     - **Video 1**: A segment of teal blocks representing video frames, with annotations indicating the duration of each frame (<0.0 seconds> to <4.0 seconds>).
+
+4. **Vision Encoder**:
+   - Below the tokenized input, there is a large blue rectangular box labeled "Vision Encoder," which processes the visual inputs.
+
+5. **Output Representation**:
+   - The output is shown as a series of horizontal bars labeled "LLM BlockN" through "LLM Block1," representing the layers of the language model.
+   - These blocks are connected to the Vision Encoder via arrows, indicating the flow of information from the encoder to the language model.
+
+6. **Additional Elements**:
+   - On the left side, there is a section labeled "Owen3: Think Deeper, Act Faster," which includes a logo and various icons representing different technologies and tools.
+   - On the right side, there is a section labeled "DeepStack," which includes a visual representation of a robotic arm interacting with an apple, indicating the application of the model in robotics and computer vision tasks.
+
+7. **Dimensions**:
+  

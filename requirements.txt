@@ -1,0 +1,43 @@
+# Core dependencies for Topic 4: Local VLLM + Playwright Web Agent
+
+# Browser automation
+playwright==1.48.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0  # Recommended parser for BeautifulSoup (faster than html.parser)
+
+# Local VLLM inference (choose one based on hardware)
+vllm>=0.11.0
+
+# Transformers and model loading
+transformers>=4.45.0
+torch>=2.0.0
+accelerate>=0.25.0
+huggingface_hub>=0.20.0  # For model downloading (used in vllm_adapters.py)
+# flash-attn>=2.5.0  # Optional: for faster attention (requires CUDA)
+
+# PDF processing
+PyMuPDF>=1.24.0  # fitz
+
+# Image processing
+Pillow>=10.0.0
+
+# OCR (required for ocr_tools.py)
+paddleocr>=2.7.0
+opencv-python>=4.8.0  # cv2, required by PaddleOCR and ocr_tools.py
+numpy>=1.24.0  # Required by opencv-python and ocr_tools.py
+
+# Data models
+pydantic>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+structlog>=24.0.0
+
+# Networking
+httpx>=0.27.0
+
+# Development (optional)
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

@@ -1,0 +1,193 @@
+{
+  "actions": [
+    {
+      "name": "navigate",
+      "description": "Navigate to URL",
+      "parameters": {
+        "url": {
+          "type": "string",
+          "required": true,
+          "description": "The URL to navigate to"
+        }
+      }
+    },
+    {
+      "name": "click",
+      "description": "Click element",
+      "parameters": {
+        "selector": {
+          "type": "object",
+          "required": true,
+          "description": "Element selector with type and value",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["text", "css"],
+              "description": "Type of selector ('text' for text-based selection, 'css' for CSS selector)"
+            },
+            "value": {
+              "type": "string",
+              "description": "Selector value"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "fill",
+      "description": "Fill text in element",
+      "parameters": {
+        "selector": {
+          "type": "object",
+          "required": true,
+          "description": "Element selector with type and value",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["text", "css"],
+              "description": "Type of selector ('text' for text-based selection, 'css' for CSS selector)"
+            },
+            "value": {
+              "type": "string",
+              "description": "Selector value"
+            }
+          }
+        },
+        "text": {
+          "type": "string",
+          "required": true,
+          "description": "Text to fill in the element"
+        }
+      }
+    },
+    {
+      "name": "type",
+      "description": "Simulate keyboard operation",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "required": false,
+          "description": "Text to type"
+        },
+        "key": {
+          "type": "string",
+          "required": false,
+          "description": "Single key to press"
+        },
+        "keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "required": false,
+          "description": "Array of keys for combination"
+        }
+      }
+    },
+    {
+      "name": "wait_for",
+      "description": "Wait for the element",
+      "parameters": {
+        "selector": {
+          "type": "object",
+          "required": true,
+          "description": "Element selector with type and value",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["text", "css"],
+              "description": "Type of selector ('text' for text-based selection, 'css' for CSS selector)"
+            },
+            "value": {
+              "type": "string",
+              "description": "Selector value"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "screenshot",
+      "description": "Screenshot on page",
+      "parameters": {
+        "path": {
+          "type": "string",
+          "required": false,
+          "description": "Path to save screenshot"
+        },
+        "full_page": {
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "description": "Whether to take full page screenshot"
+        }
+      }
+    },
+    {
+      "name": "forward",
+      "description": "Go forward by certain steps",
+      "parameters": {
+        "step": {
+          "type": "number",
+          "required": true,
+          "description": "Number of steps to go forward"
+        }
+      }
+    },
+    {
+      "name": "back",
+      "description": "Go back by certain steps",
+      "parameters": {
+        "step": {
+          "type": "number",
+          "required": true,
+          "description": "Number of steps to go back"
+        }
+      }
+    },
+    {
+      "name": "click_by_coordinates",
+      "description": "Click by coordinates",
+      "parameters": {
+        "coordinates": {
+          "type": "string",
+          "required": true,
+          "description": "Coordinates to click in format like 'x,y'"
+        }
+      }
+    },
+    {
+      "name": "download_by_url",
+      "description": "Download pdf by url",
+      "parameters": {
+        "url": {
+          "type": "string",
+          "required": true,
+          "description": "URL to download from"
+        }
+      }
+    },
+    {
+      "name": "extract_text",
+      "description": "Extract text in element",
+      "parameters": {
+        "selector": {
+          "type": "object",
+          "required": true,
+          "description": "Element selector with type and value",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["text", "css"],
+              "description": "Type of selector ('text' for text-based selection, 'css' for CSS selector)"
+            },
+            "value": {
+              "type": "string",
+              "description": "Selector value"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
